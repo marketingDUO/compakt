@@ -4,7 +4,8 @@ from datetime import date
 from bs4 import BeautifulSoup
 from content import SERVICES,REGIONS,NEW_POSTS
 from extra_posts import EXTRA_POSTS
-NEW_POSTS = NEW_POSTS + EXTRA_POSTS
+from seasonal_posts import SEASONAL_POSTS
+NEW_POSTS = NEW_POSTS + EXTRA_POSTS + SEASONAL_POSTS
 from seo_content import TOPICS,enrich
 ROOT=Path(__file__).parent;OUT=ROOT/'dist';BASE='https://www.compakt-service.de';E=html.escape;routes=[]
 FAQ=[('Welche Leistungen bietet COMPAKT Service an?','Wir verbinden Gebäudereinigung, Wachschutz, Winterdienst, Graffiti-Entfernung, Hausmeisterdienst, Grünflächenpflege, Immobilienservice, Alltagshilfe und Drohnenservice. Sie können einzelne Leistungen oder eine abgestimmte Betreuung anfragen.'),('Für wen arbeitet COMPAKT?','Wir betreuen Unternehmen, Hausverwaltungen, öffentliche Einrichtungen und private Auftraggeber. Umfang und Organisation richten sich nach Ihrem Objekt und den gewünschten Leistungen.'),('In welchen Regionen sind Sie tätig?','Unser Standort ist Fürstenwalde/Spree in Brandenburg. Anfragen für Berlin, Sachsen und Sachsen-Anhalt prüfen und koordinieren wir innerhalb der FORM Gruppe. Die Verfügbarkeit wird für das jeweilige Objekt und die benötigte Leistung abgestimmt.'),('Kann ich mehrere Leistungen kombinieren?','Ja. Beispielsweise lassen sich Reinigung, Hausmeisterdienst, Grünflächenpflege und Winterdienst zusammen organisieren. So können Aufgaben und Zuständigkeiten aufeinander abgestimmt werden.'),('Wie erhalte ich ein Angebot?','Nennen Sie uns Standort, Objektart, gewünschte Leistung und ungefähren Umfang. Vorhandene Fotos, Flächenangaben oder ein Leistungsverzeichnis helfen bei der Vorbereitung. Wir klären die Details persönlich und stimmen bei Bedarf eine Besichtigung ab.'),('Gehört COMPAKT zur FORM Gruppe?','Ja. COMPAKT wurde 2025 von der FORM Gruppe übernommen. Dadurch können zusätzliche Kompetenzen eingebunden werden, etwa die Sicherheitsleistungen der WSG und der FORM Drohnenservice.')]
