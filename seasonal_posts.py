@@ -62,7 +62,54 @@ SEASONAL_POSTS = [
 ('Aufräumen und Reinigung eindeutig zuordnen','Geschirr, Dekoration und Veranstaltungsaufbauten können die Flächen blockieren. Legen Sie fest, wer diese Gegenstände entfernt und bis wann das geschieht. Die Entsorgung besonderer Abfälle oder die Reinigung geliehener Ausstattung wird gesondert besprochen. Ein gewöhnlicher Unterhaltsauftrag enthält solche Aufgaben nicht automatisch. Eine kurze schriftliche Ergänzung schafft eine gemeinsame Grundlage für Auftraggeber und Dienstleister.'),
 ('Den nächsten Nutzungstermin mitdenken','Nach einer Abendveranstaltung kann derselbe Raum am nächsten Morgen wieder gebraucht werden. Deshalb sollten Zugang, Arbeitszeit und gegebenenfalls erforderliche Trocknung zusammen betrachtet werden. Auch Schlüsselübergabe und Schließabläufe müssen zur tatsächlichen Einsatzzeit passen. Wenn mehrere Dienstleister vor Ort sind, hilft ein gemeinsamer Ablaufplan. Offene Fragen lassen sich dann vor dem Termin statt während der Arbeiten klären.'),
 ('Eine kompakte Checkliste für die Anfrage','Notieren Sie Veranstaltungstag, Räume, besondere Verschmutzungen, gewünschte Leistungen und die nächste reguläre Nutzung. Ergänzen Sie eine Kontaktperson sowie bekannte Materialbesonderheiten. Unternehmen in Fürstenwalde und der Region können diese Angaben mit ihrer Anfrage an COMPAKT übermitteln. Die konkrete Durchführung wird nach Bedarf und Verfügbarkeit abgestimmt. Nach der Veranstaltung lohnt sich eine kurze Rückmeldung, damit die Planung für wiederkehrende Termine weiter verbessert werden kann.')]
-}
+},
+{'slug': 'tiefgarage-winter-reinigung-planen',
+ 'date': '2026-12-09',
+ 'modified': '2026-12-09',
+ 'title': 'Tiefgaragen im Winter: Reinigung ohne Parkplatzchaos planen',
+ 'category': 'Gebäudereinigung',
+ 'service': 'gebaeudereinigung',
+ 'image': 'guide-tiefgarage-winter-reinigung-planen.svg',
+ 'image_alt': 'Schematischer Tiefgaragenplan mit Zufahrt, drei Stellplätzen und einem markierten '
+              'Reinigungsabschnitt',
+ 'ai': False,
+ 'intro': 'Nasse Fahrzeuge und winterlicher Schmutzeintrag verändern den Pflegebedarf einer Tiefgarage. Mit '
+          'einem abschnittsweisen Plan lassen sich Reinigung, Stellplatznutzung und Information der Nutzer '
+          'besser aufeinander abstimmen.',
+ 'sections': [('Zufahrt, Fahrgasse und Stellplätze getrennt erfassen',
+               'In einer Tiefgarage werden nicht alle Flächen gleich genutzt. Beginnen Sie mit einer Skizze: '
+               'Wo liegen Zufahrt, Fahrgassen, Stellplätze und Zugänge zum Treppenhaus? Markieren Sie '
+               'Bereiche, in denen sich wiederholt Schmutz oder Wasser sammelt. Für Wohnanlagen und '
+               'Gewerbeobjekte in Fürstenwalde/Spree und Brandenburg ist diese Bestandsaufnahme gerade im '
+               'Dezember hilfreich. Notieren Sie außerdem Bodenmaterial, vorhandene Beschichtungen und '
+               'bekannte Schäden. Eine Reinigung soll Verschmutzungen bearbeiten; sie ersetzt keine Prüfung '
+               'von Undichtigkeiten oder beschädigten Bauteilen.'),
+              ('Freie Stellplätze verbindlich organisieren',
+               'Ein Reinigungstermin funktioniert nur, wenn die vereinbarten Flächen erreichbar sind. Teilen '
+               'Sie Nutzern rechtzeitig mit, welcher Abschnitt an welchem Tag freigehalten werden soll und '
+               'an wen Rückfragen gehen. Berücksichtigen Sie Dauerparker, Besucherplätze und abwesende '
+               'Bewohner. Bei größeren Garagen kann eine Aufteilung in mehrere Abschnitte sinnvoll sein. Die '
+               'Verwaltung klärt dabei, ob Ersatzstellplätze verfügbar sind. Bleibt ein Fahrzeug stehen, '
+               'wird die betroffene Fläche dokumentiert und das weitere Vorgehen abgestimmt; ein zweiter '
+               'Termin gehört nicht automatisch zum ursprünglichen Auftrag.'),
+              ('Verfahren und Betriebsablauf gemeinsam abstimmen',
+               'Vor der Beauftragung sollten Reinigungsdienst und Objektverantwortliche das geeignete '
+               'Verfahren anhand von Belag und Verschmutzung festlegen. Besprechen Sie die Zufahrt für '
+               'Geräte, verfügbare Anschlüsse und den vorgesehenen Umgang mit aufgenommenem Schmutzwasser. '
+               'Unbekannte Flüssigkeiten oder auffällige Flecken werden zunächst gemeldet, statt sie einfach '
+               'zu verteilen. Auch die Führung des Fahrzeug- und Fußgängerverkehrs während der Arbeiten '
+               'gehört in die Vorbereitung. Wann ein bearbeiteter Abschnitt wieder genutzt werden kann, '
+               'richtet sich nach Verfahren und tatsächlichem Zustand; eine pauschale Zeitangabe ist dafür '
+               'ungeeignet.'),
+              ('Mit einer kurzen Abnahme abschließen',
+               'Gehen Sie nach dem Termin die vereinbarten Abschnitte anhand der Skizze durch. Halten Sie '
+               'fest, welche Flächen gereinigt wurden, wo Hindernisse bestanden und welche Auffälligkeiten '
+               'an die zuständigen Fachkräfte weiterzugeben sind. Fotos sollten die Fläche zeigen und '
+               'unnötige Aufnahmen von Personen oder Kennzeichen vermeiden. Prüfen Sie anschließend, ob '
+               'einzelne stark beanspruchte Bereiche während der Wintersaison häufiger betreut werden '
+               'sollten. Für eine Anfrage an COMPAKT helfen Flächenangaben, Bilder des Bodens, die '
+               'Stellplatzanzahl und mögliche Zeitfenster. Der konkrete Leistungsumfang wird passend zum '
+               'Objekt abgestimmt.')]}
 ]
 for p in SEASONAL_POSTS:
  p.setdefault('image','guide-'+p['slug']+'.svg')
