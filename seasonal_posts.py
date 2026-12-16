@@ -109,7 +109,53 @@ SEASONAL_POSTS = [
                'einzelne stark beanspruchte Bereiche während der Wintersaison häufiger betreut werden '
                'sollten. Für eine Anfrage an COMPAKT helfen Flächenangaben, Bilder des Bodens, die '
                'Stellplatzanzahl und mögliche Zeitfenster. Der konkrete Leistungsumfang wird passend zum '
-               'Objekt abgestimmt.')]}
+               'Objekt abgestimmt.')]},
+{'slug': 'schrankoberseiten-buero-jahreswechsel-reinigen',
+ 'date': '2026-12-16',
+ 'modified': '2026-12-16',
+ 'title': 'Staub auf Schrankoberseiten: Büroreinigung zum Jahreswechsel gezielt ergänzen',
+ 'category': 'Gebäudereinigung',
+ 'service': 'gebaeudereinigung',
+ 'image': 'guide-schrankoberseiten-jahreswechsel.svg',
+ 'image_alt': 'Schematische Büroansicht mit markierten Schrankoberseiten und freien Ablagen für die geplante '
+              'Reinigung',
+ 'ai': False,
+ 'intro': 'Zum Jahresende werden Akten sortiert und manche Büros zeitweise weniger genutzt. Das ist eine '
+          'gute Gelegenheit, selten gereinigte Ablagen und Schrankoberseiten in den Blick zu nehmen. '
+          'Entscheidend sind freie Flächen, sichere Erreichbarkeit und ein klar vereinbarter Auftrag.',
+ 'sections': [('Mit einer Flächenliste statt einer Generalreinigung beginnen',
+               'Welche Stellen bleiben im Alltag regelmäßig außen vor? Gehen Sie Raum für Raum durch und '
+               'notieren Sie beispielsweise Schrankoberseiten, offene Regalböden und schwer zugängliche '
+               'Nischen neben Möbeln. Beschreiben Sie die konkrete Fläche statt nur „Büro gründlich '
+               'reinigen“. Für Unternehmen in Fürstenwalde/Spree und Brandenburg lässt sich eine solche '
+               'Liste gut mit der Aktenablage zum Jahresende verbinden. Trennen Sie dabei gewöhnlichen Staub '
+               'von Flecken, beschädigten Oberflächen oder unbekannten Rückständen, die vorab gesondert '
+               'beurteilt werden sollten.'),
+              ('Unterlagen und persönliche Gegenstände vorher wegräumen',
+               'Eine abgestimmte Reinigung braucht zugängliche Oberflächen. Legen Sie intern fest, wer '
+               'Ordner, Dekoration und persönliche Gegenstände entfernt und später wieder einräumt. '
+               'Vertrauliche Dokumente werden durch die dafür zuständigen Beschäftigten gesichert. Der '
+               'Reinigungsdienst sollte weder entscheiden müssen, welche Unterlagen wegkönnen, noch '
+               'eigenständig eine neue Ablageordnung schaffen. Lassen Sie keine schweren Kisten provisorisch '
+               'auf hohen Möbeln zurück. Beschriften Sie vorübergehende Sammelplätze, damit nach dem Termin '
+               'alles wieder an seinen vorgesehenen Ort gelangt.'),
+              ('Hohe Flächen und empfindliche Ausstattung gesondert besprechen',
+               'Übermitteln Sie ungefähre Höhen und Fotos der betroffenen Möbel. Der Dienstleister kann '
+               'damit prüfen, welche Hilfsmittel und Verfahren benötigt werden. Bürostühle oder '
+               'improvisierte Aufbauten sind keine geeignete Lösung für schwer erreichbare Stellen. '
+               'Materialangaben helfen ebenfalls: Beschichtetes Holz, empfindliche Dekorflächen und '
+               'technische Geräte werden unterschiedlich behandelt. Lüftungsgitter, Leuchten oder '
+               'elektrische Ausstattung sollten ausdrücklich angesprochen werden; aus einer vereinbarten '
+               'Schrankreinigung folgt kein Auftrag für technische Wartung oder das Öffnen von Geräten.'),
+              ('Termin, Umfang und Rückmeldung verbindlich festhalten',
+               'Fragen Sie frühzeitig nach einem passenden Zeitfenster zwischen letzter Nutzung und '
+               'Arbeitsbeginn im neuen Jahr. Vereinbaren Sie, welche Räume vorbereitet sind, wer Zugang '
+               'ermöglicht und welche Flächen zum Auftrag gehören. Zusatzarbeiten sollten mit Aufwand und '
+               'Freigabe geklärt sein, bevor die Reinigung beginnt. Bei der Übergabe wird anhand der '
+               'Flächenliste geprüft, was erledigt wurde und wo Hindernisse bestanden. Für eine Anfrage an '
+               'COMPAKT reichen als Einstieg Raumanzahl, Flächenbeschreibung, Fotos und gewünschter '
+               'Zeitraum. Anschließend lässt sich entscheiden, welche Ablagen künftig regelmäßig '
+               'berücksichtigt werden und welche weiterhin einen gesonderten Termin brauchen.')]}
 ]
 for p in SEASONAL_POSTS:
  p.setdefault('image','guide-'+p['slug']+'.svg')
