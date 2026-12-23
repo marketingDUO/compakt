@@ -155,7 +155,52 @@ SEASONAL_POSTS = [
                'Flächenliste geprüft, was erledigt wurde und wo Hindernisse bestanden. Für eine Anfrage an '
                'COMPAKT reichen als Einstieg Raumanzahl, Flächenbeschreibung, Fotos und gewünschter '
                'Zeitraum. Anschließend lässt sich entscheiden, welche Ablagen künftig regelmäßig '
-               'berücksichtigt werden und welche weiterhin einen gesonderten Termin brauchen.')]}
+               'berücksichtigt werden und welche weiterhin einen gesonderten Termin brauchen.')]},
+{'slug': 'paketablagen-weihnachten-mehrfamilienhaus',
+ 'date': '2026-12-23',
+ 'modified': '2026-12-23',
+ 'title': 'Pakete im Hausflur: Ablagen rund um Weihnachten sinnvoll organisieren',
+ 'category': 'Immobilienservice',
+ 'service': 'immobilienservice',
+ 'image': 'guide-paketablagen-weihnachten.svg',
+ 'image_alt': 'Schematische Darstellung einer Paketablage mit getrenntem Abholbereich und freiem Durchgang',
+ 'ai': False,
+ 'intro': 'Geschenke, Rücksendungen und Urlaubsabwesenheiten verändern rund um Weihnachten die Paketablage '
+          'in Wohnhäusern. Eine klar abgestimmte Organisation hilft Hausverwaltungen, Bewohnern und der '
+          'Objektbetreuung, den Überblick zu behalten und die Reinigung planbar zu machen.',
+ 'sections': [('Zuerst den tatsächlichen Ablageort klären',
+               'Wo landen Sendungen im Alltag: neben den Briefkästen, vor Wohnungstüren oder in einem eigens '
+               'vorgesehenen Raum? Ein kurzer Rundgang zeigt, ob die vereinbarte Lösung auch genutzt wird. '
+               'In Mehrfamilienhäusern in Fürstenwalde/Spree und Brandenburg lohnt sich dieser Blick vor den '
+               'Feiertagen besonders. Ein vorhandenes Regal macht einen Standort noch nicht automatisch '
+               'geeignet. Die Verwaltung sollte prüfen, ob der Bereich für die Ablage vorgesehen ist und wie '
+               'sich die Nutzung mit Zugängen und den Regeln des Hauses vereinbaren lässt.'),
+              ('Abholung und Abwesenheit verständlich regeln',
+               'Bewohner sollten wissen, wo Sendungen abgelegt werden dürfen und wie sie ihre Abholung '
+               'organisieren. Wer verreist, kann rechtzeitig eine persönliche Lösung für erwartete '
+               'Lieferungen vereinbaren. Die Objektbetreuung übernimmt dadurch nicht automatisch die '
+               'Annahme, Lagerung oder Weitergabe von Paketen. Solche Aufgaben brauchen eine ausdrückliche '
+               'Absprache. Ein kurzer Aushang kann die geltende Regelung und eine zuständige Kontaktstelle '
+               'nennen. Namen, Sendungsnummern oder Fotos fremder Adressetiketten gehören dabei nicht auf '
+               'eine öffentlich zugängliche Übersicht.'),
+              ('Verpackungen und fremde Sendungen unterscheiden',
+               'Leere Kartons, Füllmaterial und noch verschlossene Pakete dürfen im Arbeitsalltag nicht '
+               'miteinander verwechselt werden. Vereinbaren Sie, wer tatsächlich leere Verpackungen entfernt '
+               'und wo diese bis zur Entsorgung hingehören. Unklare Gegenstände werden zunächst gemeldet. '
+               'Reinigungskräfte sollten fremde Sendungen weder öffnen noch eigenständig entsorgen oder an '
+               'andere Orte verteilen. Für die Bodenpflege ist hilfreich, wenn der abgestimmte Bereich zu '
+               'einem bekannten Zeitpunkt freigeräumt wird. So lässt sich reinigen, ohne dass Pakete '
+               'mehrfach umgestellt werden müssen.'),
+              ('Nach den Feiertagen kontrollieren und nachsteuern',
+               'Prüfen Sie nach Weihnachten, ob Sendungen ungewöhnlich lange liegen bleiben, Verpackungen '
+               'zurückgelassen wurden oder die Ablage regelmäßig überfüllt ist. Eine Meldung mit Ort und '
+               'sachlicher Beschreibung genügt meist für die erste Abstimmung; persönliche Lieferdaten sind '
+               'dafür nicht erforderlich. Wiederkehrende Probleme können auf einen ungeeigneten Standort '
+               'oder unklare Zuständigkeiten hinweisen. Für die Zusammenarbeit mit COMPAKT lässt sich '
+               'festhalten, welche Sichtkontrollen und Reinigungsflächen zum vereinbarten Immobilienservice '
+               'gehören. Zusatzaufgaben werden gesondert besprochen. Eine kurze gemeinsame Auswertung hilft, '
+               'die Lösung auch für spätere Lieferungen und Rücksendungen im Januar alltagstauglich zu '
+               'halten.')]}
 ]
 for p in SEASONAL_POSTS:
  p.setdefault('image','guide-'+p['slug']+'.svg')
