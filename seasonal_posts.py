@@ -200,7 +200,57 @@ SEASONAL_POSTS = [
                'festhalten, welche Sichtkontrollen und Reinigungsflächen zum vereinbarten Immobilienservice '
                'gehören. Zusatzaufgaben werden gesondert besprochen. Eine kurze gemeinsame Auswertung hilft, '
                'die Lösung auch für spätere Lieferungen und Rücksendungen im Januar alltagstauglich zu '
-               'halten.')]}
+               'halten.')]},
+{'slug': 'klebereste-weihnachtsdekoration-reinigung',
+ 'date': '2026-12-30',
+ 'modified': '2026-12-30',
+ 'title': 'Nach der Weihnachtsdekoration: Klebereste an Glas und Möbeln richtig einordnen',
+ 'category': 'Gebäudereinigung',
+ 'service': 'gebaeudereinigung',
+ 'image': 'guide-klebereste-weihnachtsdekoration.svg',
+ 'image_alt': 'Schematische Übersicht mit Glasfläche, Tür und Möbeloberfläche zur getrennten Erfassung von '
+              'Kleberesten',
+ 'ai': False,
+ 'intro': 'Wenn Sterne, Fensterbilder und Hinweisschilder nach den Feiertagen verschwinden, bleiben manchmal '
+          'Klebestreifen oder sichtbare Spuren zurück. Für die Reinigung zählt, auf welcher Oberfläche sie '
+          'sitzen. Eine kurze Bestandsaufnahme erleichtert die Abstimmung und vermeidet unpassende '
+          'Behandlungsversuche.',
+ 'sections': [('Oberfläche und Befestigung getrennt erfassen',
+               'Notieren Sie, wo die Dekoration angebracht war: an einer Glasscheibe, einem lackierten '
+               'Türblatt oder einer beschichteten Möbelfront. Ähnlich aussehende Flächen können '
+               'unterschiedliche Pflegehinweise haben. Halten Sie nach Möglichkeit auch fest, welches '
+               'Klebeband oder Befestigungsmaterial verwendet wurde und wie lange es angebracht war. Für '
+               'Büros, Praxen und verwaltete Wohngebäude in Fürstenwalde/Spree und Brandenburg lässt sich '
+               'diese Übersicht gut beim Aufräumen zum Jahreswechsel erstellen. Ein Foto der betroffenen '
+               'Stelle hilft bei der Vorbereitung; vertrauliche Unterlagen sollten dabei nicht sichtbar '
+               'sein.'),
+              ('Rückstände nicht mit Schäden verwechseln',
+               'Eine sichtbare Kontur ist nicht zwangsläufig ein entfernbarer Kleberest. Verfärbungen, '
+               'abgelöste Beschichtungen und ältere Kratzer können ebenfalls auffallen, sobald die '
+               'Dekoration fehlt. Dokumentieren Sie den Zustand deshalb vor weiteren Arbeiten. Benennen Sie '
+               'bereits erfolgte Versuche und dabei eingesetzte Produkte. Eine Reinigung kann eine '
+               'beschädigte Oberfläche nicht wiederherstellen. Wenn unklar ist, was vorliegt, sollte der '
+               'Zustand zunächst fachlich beurteilt werden, statt die Stelle immer wieder stärker zu '
+               'bearbeiten.'),
+              ('Das Verfahren vor der Behandlung abstimmen',
+               'Vermeiden Sie pauschale Lösungen für das ganze Gebäude. Scharfe Klingen, raue Hilfsmittel '
+               'oder ein beliebiger Klebstoffentferner passen nicht automatisch zu jeder Oberfläche. '
+               'Maßgeblich sind Material, vorhandene Beschichtungen und die Pflege- beziehungsweise '
+               'Anwendungshinweise. Auch Glas kann besondere Oberflächeneigenschaften besitzen, die bei der '
+               'Auswahl zu berücksichtigen sind. Bei einer vorgesehenen Sonderbehandlung kann eine '
+               'unauffällige Probefläche helfen, die Verträglichkeit einzuschätzen. Die konkrete '
+               'Durchführung wird mit der zuständigen Reinigungskraft oder dem Fachbetrieb abgestimmt; '
+               'unbekannte Mittel werden nicht miteinander kombiniert.'),
+              ('Abbau, Reinigung und Kontrolle zusammen planen',
+               'Klären Sie, wer die Dekoration abnimmt, elektrische Ausstattung entfernt und Fensterbänke '
+               'oder Möbel freiräumt. Die Entfernung von Kleberesten ist im gewöhnlichen Unterhaltsauftrag '
+               'nicht selbstverständlich enthalten. Melden Sie Anzahl, Größe und Lage der betroffenen '
+               'Stellen daher gesondert und vereinbaren Sie Umfang sowie Zeitfenster. Für eine Anfrage an '
+               'COMPAKT sind Materialangaben und Fotos eine hilfreiche Grundlage. Nach der Bearbeitung '
+               'sollten verbleibende Spuren gemeinsam eingeordnet werden. Bewahren Sie passende '
+               'Pflegeinformationen auf und berücksichtigen Sie die Erfahrungen bei der nächsten Dekoration: '
+               'Geeignete Befestigungen und ein abgestimmter Ablageort für Unterlagen erleichtern spätere '
+               'Arbeiten.')]}
 ]
 for p in SEASONAL_POSTS:
  p.setdefault('image','guide-'+p['slug']+'.svg')
